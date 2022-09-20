@@ -9,6 +9,9 @@
 - Class Diagram(Low-Level)
 - Sequence
 - State Machine
+## Architectural space Modelling UMLs
+- Component Diagram
+- Deployment Diagram
 
 # Technologies and Tools
 - Django REST
