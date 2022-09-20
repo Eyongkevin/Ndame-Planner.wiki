@@ -1,11 +1,11 @@
 # UMLs
 
 ## Problem space modelling UMLs
+- Use Case 
 - Class Diagram(High-Level)
 - Package Diagram
 - Activity Diagram
 ## Solution space modelling UMLs
-- Use Case 
 - Class Diagram(Low-Level)
 - Sequence
 - State Machine
