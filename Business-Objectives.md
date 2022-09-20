@@ -1,9 +1,15 @@
-# Business Objectives 
+# Problem Space 
 It provides a means to plan meals in an efficient way.
 
 This will be achieved by developing a PWA(Progressive Web Application).
 
 The reason for this project is that many people don't eat healthy either because they don't know exactly what to cook at certain point in time, given their budget. Have you ever asked yourself "**What will I cook today**" and you look at your budget and it's hard to decide? Control your budget, know exactly what you can cook throughout a period of time(days, weeks, months).
+
+Here are the key problems we are want to solve:
+- Users don't eat healthy, one of the reasons will be because they don't actually know what to eat to keep them healthy.
+- Users find it hard to plan their meals in a monthly bases due to low budget
+- Users are limited in their choice of meals because they are not exposed to a great variety of meals.
+- In Africa, most meals were founded by culture. We don't embrace our culture by recognising the culture behind a meal.
 
 
 ## MVP
